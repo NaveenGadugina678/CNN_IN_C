@@ -4,6 +4,7 @@ writting convolution neural network in C and training it on MNIST dataset.
 
 
 ### Current files structure
+```
 .
 ├── compile_flags.txt
 ├── data/
@@ -26,7 +27,8 @@ writting convolution neural network in C and training it on MNIST dataset.
     └── rng/
         ├── rng.c
         └── rng.h
-  
+``` 
+
 ### mat
 It is a matrix library written from scratch.  
 ### plt
