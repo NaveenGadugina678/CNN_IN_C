@@ -5,27 +5,27 @@ writting convolution neural network in C and training it on MNIST dataset.
 
 ### Current files structure
 .
-├── compile_flags.txt  
-├── data  
-│   ├── t10k-images-idx3-ubyte  
-│   ├── t10k-labels-idx1-ubyte  
-│   ├── train-images-idx3-ubyte  
-│   └── train-labels-idx1-ubyte  
-├── download.sh  
-├── image.pgm  
-├── Makefile  
-├── README.md  
-└── src  
-    ├── main.c  
-    ├── mat  
-    │   ├── mat.c  
-    │   └── mat.h  
-    ├── plt  
-    │   ├── plt.c  
-    │   └── plt.h  
-    └── rng  
-        ├── rng.c  
-        └── rng.h  
+├── compile_flags.txt
+├── data/
+│   ├── t10k-images-idx3-ubyte
+│   ├── t10k-labels-idx1-ubyte
+│   ├── train-images-idx3-ubyte
+│   └── train-labels-idx1-ubyte
+├── download.sh
+├── image.pgm
+├── Makefile
+├── README.md
+└── src/
+    ├── main.c
+    ├── mat/
+    │   ├── mat.c
+    │   └── mat.h
+    ├── plt/
+    │   ├── plt.c
+    │   └── plt.h
+    └── rng/
+        ├── rng.c
+        └── rng.h
   
 ### mat
 It is a matrix library written from scratch.  
