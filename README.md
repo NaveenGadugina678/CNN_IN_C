@@ -28,12 +28,14 @@ writting convolution neural network in C and training it on MNIST dataset.
         ├── rng.c
         └── rng.h
 ``` 
+--- 
 
 ### mat
 It is a matrix library written from scratch.  
 ### plt
 It is a plotting library used to plot histograms and matrix heat map.  
 ### rng
-It is a random number generator library.
+It is a random number generator library.  
 
+---
 - Everything is influenced by [*Richard*](https://www.youtube.com/@richardvdoost)
